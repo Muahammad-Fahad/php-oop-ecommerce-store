@@ -1,0 +1,4 @@
+<?php
+<h1>order placed successfully</h1>
+
+?>
